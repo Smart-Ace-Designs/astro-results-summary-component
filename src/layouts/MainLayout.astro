@@ -1,6 +1,7 @@
 ---
 import "@/styles/global.css";
 import { ClientRouter } from "astro:transitions";
+import { Font } from "astro:assets";
 
 interface Props {
   title?: string;
@@ -23,9 +24,10 @@ const { title = "Astro", description = "An Astro website." } = Astro.props;
     />
     <title>{title}</title>
 
+    <Font cssVariable="--font-hanken-grotesk" preload />
     <ClientRouter />
   </head>
-  <body>
+  <body class="text-lg">
     <slot />
   </body>
 </html>

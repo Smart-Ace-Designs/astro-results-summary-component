@@ -1,5 +1,5 @@
 // @ts-check
-import { defineConfig } from "astro/config";
+import { defineConfig, fontProviders } from "astro/config";
 
 import tailwindcss from "@tailwindcss/vite";
 
@@ -16,4 +16,13 @@ export default defineConfig({
       ],
     },
   },
+  fonts: [
+    {
+      name: "Hanken Grotesk",
+      provider: fontProviders.google(),
+      cssVariable: "--font-hanken-grotesk",
+      weights: [500, 700, 800],
+      styles: ["normal"],
+    },
+  ],
 });

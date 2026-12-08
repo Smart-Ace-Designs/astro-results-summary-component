@@ -1,1 +1,25 @@
 @import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-hanken-grotesk);
+}
+
+@theme {
+  /* Primary */
+  --color-theme-light-red: hsl(0, 100%, 67%);
+  --color-theme-orangey-yellow: hsl(39, 100%, 56%);
+  --color-theme-green-teal: hsl(166, 100%, 37%);
+  --color-theme-cobalt-blue: hsl(234, 85%, 45%);
+
+  /* Neutral: */
+  --color-theme-white: hsl(0, 0%, 100%);
+  --color-theme-pale-blue: hsl(221, 100%, 96%);
+  --color-theme-light-lavender: hsl(241, 100%, 89%);
+  --color-theme-dark-gray-blue: hsl(224, 30%, 27%);
+
+  /* Gradients: */
+  --color-theme-light-slate-blue: hsl(252, 100%, 67%); /* background */
+  --color-theme-light-royal-blue: hsl(241, 81%, 54%); /* background */
+  --color-theme-violet-blue: hsla(256, 72%, 46%, 1); /* circle */
+  --color-theme-persion-blue: hsla(241, 72%, 46%, 0); /* circle */
+}
