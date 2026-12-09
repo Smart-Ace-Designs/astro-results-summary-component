@@ -1,5 +1,8 @@
 ---
 import MainLayout from "@/layouts/MainLayout.astro";
+import ScorePill from "@/components/ScorePill.astro";
+
+import scores from "@/data/scores";
 ---
 
 <MainLayout
@@ -16,10 +19,9 @@ import MainLayout from "@/layouts/MainLayout.astro";
       </div>
       <div>
         <h2>Summary</h2>
-        <span>Reaction 80 / 100</span>
-        <span>Memory 92 / 100</span>
-        <span>Verbal 61 / 100</span>
-        <span>Visual 72 / 100 </span>
+        <div class="flex flex-col gap-y-3">
+          {scores.map((score) => <ScorePill score={score} />)}
+        </div>
         <button type="button">Continue</button>
       </div>
     </article>

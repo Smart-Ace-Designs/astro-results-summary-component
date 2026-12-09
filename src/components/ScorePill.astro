@@ -1,0 +1,35 @@
+---
+import type { Score } from "@/data/scores";
+
+interface Props {
+  score: Score;
+}
+const {
+  score: { category, score, icon: Icon, color },
+  ...rest
+} = Astro.props;
+
+const colorVariants = {
+  red: "bg-theme-light-red/5 text-theme-light-red",
+  yellow: "bg-theme-orangey-yellow/5 text-theme-orangey-yellow",
+  teal: "bg-theme-green-teal/5 text-theme-green-teal",
+  blue: "bg-theme-cobalt-blue/5 text-theme-cobalt-blue",
+};
+---
+
+<span
+  class:list={[
+    `${colorVariants[color as keyof typeof colorVariants]}`,
+    "flex items-center justify-between rounded-lg p-4 font-bold",
+  ]}
+  {...rest}
+>
+  <span class="flex items-center gap-x-3">
+    <Icon />
+    {category}
+  </span>
+  <span>
+    <span class="text-theme-dark-gray-blue">{score}</span>
+    <span class="text-theme-dark-gray-blue/50"> / 100</span>
+  </span>
+</span>

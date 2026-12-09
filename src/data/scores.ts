@@ -9,6 +9,7 @@ export interface Score {
   category: string;
   score: number;
   icon: SvgComponent;
+  color: string;
 }
 
 const scores: Score[] = [
@@ -16,21 +17,25 @@ const scores: Score[] = [
     category: "Reaction",
     score: 80,
     icon: Reaction,
+    color: "red",
   },
   {
     category: "Memory",
     score: 92,
     icon: Memory,
+    color: "yellow",
   },
   {
     category: "Verbal",
     score: 61,
     icon: Verbal,
+    color: "teal",
   },
   {
     category: "Visual",
     score: 72,
     icon: Visual,
+    color: "blue",
   },
 ];
 
