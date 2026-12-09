@@ -4,8 +4,8 @@ import ScorePill from "@/components/ScorePill.astro";
 import scores from "@/data/scores";
 ---
 
-<div>
-  <h2>Summary</h2>
+<div class="p-10">
+  <h2 class="text-2xl font-bold text-theme-dark-gray-blue">Summary</h2>
   <div class="flex flex-col gap-y-3">
     {scores.map((score) => <ScorePill score={score} />)}
   </div>
