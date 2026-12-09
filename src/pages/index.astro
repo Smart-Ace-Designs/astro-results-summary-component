@@ -1,6 +1,7 @@
 ---
 import MainLayout from "@/layouts/MainLayout.astro";
-import ScoreCard from "@/components/ScoreCard.astro";
+import Results from "@/components/Results.astro";
+import Summary from "@/components/Summary.astro";
 ---
 
 <MainLayout
@@ -9,13 +10,8 @@ import ScoreCard from "@/components/ScoreCard.astro";
 >
   <main class="flex min-h-dvh items-center justify-center">
     <article>
-      <div>
-        <h1>Your Result</h1>
-        <span>76 of 100</span>
-        <p>Great</p>
-        <p>You scored higher than 65% of the people who have taken these tests.</p>
-      </div>
-      <ScoreCard />
+      <Results />
+      <Summary />
     </article>
   </main>
 </MainLayout>
