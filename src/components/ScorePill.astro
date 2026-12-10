@@ -17,9 +17,9 @@ const colorVariants = {
 };
 ---
 
-<span
+<div
   class:list={[
-    `${colorVariants[color as keyof typeof colorVariants]}`,
+    colorVariants[color as keyof typeof colorVariants],
     "flex items-center justify-between rounded-xl p-3.5 font-bold",
   ]}
   {...rest}
@@ -32,4 +32,4 @@ const colorVariants = {
     <span class="text-theme-dark-gray-blue">{score}</span>
     <span class="text-theme-dark-gray-blue/50"> / 100</span>
   </span>
-</span>
+</div>
