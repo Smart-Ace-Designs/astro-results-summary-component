@@ -22,4 +22,6 @@
   --color-theme-light-royal-blue: hsl(241, 81%, 54%); /* background */
   --color-theme-violet-blue: hsla(256, 72%, 46%, 1); /* circle */
   --color-theme-persian-blue: hsla(241, 72%, 46%, 0); /* circle */
+
+  --shadow-theme-card: 0 30px 60px rgba(61, 108, 236, 0.15);
 }
