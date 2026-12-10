@@ -9,7 +9,9 @@ import scores from "@/data/scores";
   <div class="mb-11 flex flex-col gap-y-4">
     {scores.map((score) => <ScorePill score={score} />)}
   </div>
-  <button type="button" class="rounded-full bg-theme-dark-gray-blue py-3.5 text-theme-white"
+  <button
+    type="button"
+    class="cursor-pointer rounded-full bg-theme-dark-gray-blue py-3.5 text-theme-white hover:bg-theme-persian-blue"
     >Continue</button
   >
 </div>
