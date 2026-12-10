@@ -4,9 +4,9 @@ import ScorePill from "@/components/ScorePill.astro";
 import scores from "@/data/scores";
 ---
 
-<div class="flex flex-col px-9 pt-9 pb-11">
-  <h2 class="mb-6.25 text-2xl font-bold text-theme-dark-gray-blue">Summary</h2>
-  <ul class="mb-11 flex flex-col gap-y-4">
+<div class="flex flex-col px-7 pt-5 pb-11 md:px-9 md:pt-9">
+  <h2 class="mb-5 font-bold text-theme-dark-gray-blue md:mb-6.25 md:text-2xl">Summary</h2>
+  <ul class="mb-6 flex flex-col gap-y-4.5 md:mb-11">
     {
       scores.map((score) => (
         <li>
